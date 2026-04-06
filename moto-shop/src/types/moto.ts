@@ -2,12 +2,12 @@ export interface Moto {
   id: number;
   brand: string;
   model: string;
-  cc: number;        // Cilindrada
+  cc: number;
   price: number;
   image: string;
-  category: 'Sport' | 'Naked' | 'Adventure' | 'Scooter'; // Categorías fijas
+  category: "Sport" | "Naked" | "Adventure" | "Scooter";
 }
 
 export interface CartItem extends Moto {
-  quantity: number;
+  quantity: number; // <--- Usamos 'quantity'
 }
